@@ -56,6 +56,10 @@ Michael Haugh, [michael.haugh@uq.edu.au](mailto:michael.haugh@uq.edu.au), The Un
 
 <br>
 
+## Governance 
+
+The PILARS protocols are [governed](https://pilars-protocols.github.io/governance/) by the [Pilars-Protocols Github Organization](https://github.com/pilars-protocols/governance), which has a [charter](https://pilars-protocols.github.io/governance/org-docs/CHARTER.html) and a [steering committee](https://pilars-protocols.github.io/governance/org-docs/STEERING-COMMITTEE.html). 
+
 ## Overview
 
 This document sets out protocols for the design and implementation of sustainable [Archival Repository] services to achieve “CAREful FAIRness”, i.e. to support the [CARE]  (@carrollCAREPrinciplesIndigenous2020a) and [FAIR] (@wilkinsonFAIRGuidingPrinciples2016) principles.
